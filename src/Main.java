@@ -80,7 +80,7 @@ public class Main {
         }
     }
 
-    // ===== Helpers =====
+
     private static int leerEntero(String prompt) {
         while (true) {
             System.out.print(prompt);

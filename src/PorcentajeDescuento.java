@@ -1,7 +1,7 @@
 
 
 class PorcentajeDescuento extends DiscountDecorator {
-    private final double porcentaje; // 0.10 = 10%
+    private final double porcentaje;
 
     public PorcentajeDescuento(DiscountComponent wrappee, double porcentaje) {
         super(wrappee);
